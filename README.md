@@ -119,6 +119,5 @@ seaborn        yfinance ipywidgets         JupyterLab
 
 ## 👤 Author
 
-**[Your Name]**  
-MBA (Finance & Analytics) | SEBI-Registered Research Analyst  
-[LinkedIn](https://linkedin.com/in/yourprofile) · [GitHub](https://github.com/yourusername) · [Portfolio](https://yoursite.com)
+**[ANISH SINGHAL]**  
+
